@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+out/
+results/
+.venv/
+venv/
+.DS_Store
+
+# generated example data (recreate with the scripts in example/)
+example/vesicle_sizer/crops/
+example/*/out/

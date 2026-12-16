@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: vesicle_analysis
+message: If you use this software, please cite it as below.
+type: software
+authors:
+  - given-names: Max
+    family-names: Wichert
+    affiliation: Leiden Institute of Chemistry, Leiden University
+    orcid: "https://orcid.org/0000-0002-5302-3105"
+repository-code: "https://github.com/maximilianwichert/vesicle_analysis"
+abstract: >-
+  Analysis tools for cryo-EM/TEM images of vesicles. membrane_thickness.py
+  measures trough-to-trough (head-group to head-group) membrane thickness
+  from grey-value line profiles, with profile alignment by
+  cross-correlation, quality control and variance-component analysis.
+  vesicle_sizer.py measures vesicle diameter at the bilayer midline from
+  image crops, by scoring the azimuthally averaged radial intensity profile
+  for a bilayer and tracing the midline by dynamic programming, with shape
+  descriptors and dispersity statistics.
+keywords:
+  - cryo-EM
+  - cryo-TEM
+  - membrane thickness
+  - vesicles
+  - polymersomes
+  - image analysis
+  - particle sizing
+  - dispersity
+license: MIT
+version: 1.1.0

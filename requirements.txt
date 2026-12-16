@@ -1,0 +1,9 @@
+# membrane_thickness.py
+numpy>=1.21
+pandas>=1.3
+scipy>=1.7
+matplotlib>=3.4
+
+# vesicle_sizer.py (in addition to the above)
+pillow>=9.0
+opencv-python-headless>=4.5
